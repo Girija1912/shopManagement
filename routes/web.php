@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\CustomerController;
+use App\Http\Controllers\ProductController;
 use Illuminate\Support\Facades\Route;
 
 // Route::get('/', function () {
@@ -16,3 +17,6 @@ Route::get('/view_customer', [CustomerController::class, 'viewCustomer'])->name(
 Route::get('/update_customer/{id}', [CustomerController::class, 'updateCustomer'])->name('updateCustomer');
 Route::post('/update_customer/{id}', [CustomerController::class, 'postUpdateCustomer'])->name('postUpdateCustomer');
 Route::get('/deleteCustomer/{id}', [CustomerController::class, 'deleteCustomer'])->name('deleteCustomer');
+
+
+Route::get('/add_product', [ProductController::class, 'addProduct'])->name('addProduct');

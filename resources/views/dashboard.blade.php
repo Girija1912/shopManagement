@@ -28,6 +28,9 @@
                             <a class="nav-link" href="/view_customer">view Customer</a>
                         </li>
                         <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="/add_product">Add Product</a>
+                        </li>
+                        <li class="nav-item">
                             <a class="nav-link" href="#">Pricing</a>
                         </li>
                         <li class="nav-item">
@@ -42,6 +45,8 @@
         @yield('add_customer')
         @yield('view_customer')
         @yield('update_customer')
+
+        @yield('add_product')
     </section>
 </body>
 
