@@ -1,7 +1,18 @@
 <?php
 
+use App\Http\Controllers\CustomerController;
 use Illuminate\Support\Facades\Route;
 
+// Route::get('/', function () {
+//     return view('welcome');
+// });
+
 Route::get('/', function () {
-    return view('welcome');
+    return view('dashboard');
 });
+Route::get('/add_customer', [CustomerController::class, 'add_customer'])->name('add_customer');
+Route::post('/add_customer', [CustomerController::class, 'postaddCustomer'])->name('postaddCustomer');
+Route::get('/view_customer', [CustomerController::class, 'viewCustomer'])->name('view_customer');
+Route::get('/update_customer/{id}', [CustomerController::class, 'updateCustomer'])->name('updateCustomer');
+Route::post('/update_customer/{id}', [CustomerController::class, 'postUpdateCustomer'])->name('postUpdateCustomer');
+Route::get('/deleteCustomer/{id}', [CustomerController::class, 'deleteCustomer'])->name('deleteCustomer');
