@@ -31,7 +31,7 @@
                             <a class="nav-link active" aria-current="page" href="/add_product">Add Product</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Pricing</a>
+                            <a class="nav-link" href="/view_product">view Product</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
@@ -47,6 +47,7 @@
         @yield('update_customer')
 
         @yield('add_product')
+        @yield('view_product')
     </section>
 </body>
 

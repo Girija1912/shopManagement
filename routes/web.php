@@ -20,3 +20,5 @@ Route::get('/deleteCustomer/{id}', [CustomerController::class, 'deleteCustomer']
 
 
 Route::get('/add_product', [ProductController::class, 'addProduct'])->name('addProduct');
+Route::post('/add_product', [ProductController::class, 'postAddProduct'])->name('postAddProduct');
+Route::get('/view_product', [ProductController::class, 'viewProduct'])->name('viewProduct');

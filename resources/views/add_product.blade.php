@@ -2,13 +2,21 @@
 
 
 @section('add_product')
+
+@if(session('product_message'))
 <div>
-    <form action="" method="post">
+    {{session('product_message')}}
+</div>
+@endif
+
+
+<div>
+    <form action="{{route('postAddProduct')}}" method="post">
         @csrf
         <input type="text" name="name" placeholder="Enter Product Name Here!">
         <input type="number" name="price" placeholder="Enter product price">
         <input type="number" name="stock" placeholder="Enter stock">
-        <textarea name="description" id="">Descriptions...</textarea>
+        <textarea name="description">Descriptions...</textarea>
         <input type="submit" name="submit" value="Add Product">
     </form>
 </div>
