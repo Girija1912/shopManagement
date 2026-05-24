@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\CustomerController;
 use App\Http\Controllers\ProductController;
+use App\Models\Product;
 use Illuminate\Support\Facades\Route;
 
 // Route::get('/', function () {
@@ -22,3 +23,6 @@ Route::get('/deleteCustomer/{id}', [CustomerController::class, 'deleteCustomer']
 Route::get('/add_product', [ProductController::class, 'addProduct'])->name('addProduct');
 Route::post('/add_product', [ProductController::class, 'postAddProduct'])->name('postAddProduct');
 Route::get('/view_product', [ProductController::class, 'viewProduct'])->name('viewProduct');
+Route::get('/delete_product/{id}', [ProductController::class, 'deleteProduct'])->name('deleteProduct');
+Route::get('/update_product/{id}', [ProductController::class, 'updateProduct'])->name('updateProduct');
+Route::post('/update_product/{id}', [ProductController::class, 'postUpdateProduct'])->name('postUpdateProduct');

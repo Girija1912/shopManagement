@@ -2,8 +2,15 @@
 
 @section('view_product')
 
+@if(session('delete_message'))
+<div>
+    {{session('delete_message')}}
+</div>
+@endif
+
 
 <div>
+    <h2>View Product Details</h2>
     <table class="table table-striped">
         <thead>
             <tr>
@@ -23,8 +30,8 @@
                 <td>{{$product->price}}</td>
                 <td>{{$product->stock}}</td>
                 <td>{{$product->description}}</td>
-                <td><a href="" style="color:white;text-decoration:none;padding:5px;border:1px;border-radius:10px; background-color:blue">Update</a>
-                    <a href="" style="color:white;text-decoration:none;padding:5px;border:1px;border-radius:10px; background-color:Red" onclick="return confirm('Are you sure?')">Delete</a>
+                <td><a href="{{route('updateProduct',$product->id)}}" style="color:white;text-decoration:none;padding:5px;border:1px;border-radius:10px; background-color:blue">Update</a>
+                    <a href="{{route('deleteProduct',$product->id)}}" style="color:white;text-decoration:none;padding:5px;border:1px;border-radius:10px; background-color:Red" onclick="return confirm('Are you sure?')">Delete</a>
                 </td>
             </tr>
             @endforeach

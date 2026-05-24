@@ -48,6 +48,7 @@
 
         @yield('add_product')
         @yield('view_product')
+        @yield('update_product')
     </section>
 </body>
 

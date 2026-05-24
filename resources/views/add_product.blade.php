@@ -11,6 +11,7 @@
 
 
 <div>
+    <h1>ADD PRODUCT DETAILS:</h1>
     <form action="{{route('postAddProduct')}}" method="post">
         @csrf
         <input type="text" name="name" placeholder="Enter Product Name Here!">
